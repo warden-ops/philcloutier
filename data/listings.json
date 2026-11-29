@@ -2,7 +2,7 @@
   "source": "https://www.remax-quebec.com/fr/courtiers-immobiliers/philippe.cloutier",
   "brokerSlug": "philippe.cloutier",
   "brokerId": 25624,
-  "syncedAt": "2026-11-28T20:25:32.113Z",
+  "syncedAt": "2026-11-29T20:45:30.132Z",
   "listings": [
     {
       "id": "19593721",
@@ -10,10 +10,10 @@
       "status": "a-vendre",
       "statusLabel": "À vendre",
       "openHouse": {
-        "label": "Visite libre demain",
-        "from": "2026-11-29T11:00:00-05:00",
-        "to": "2026-11-29T13:00:00-05:00",
-        "text": "Visite libre demain · dimanche 29 novembre 2026 à 11 h 00 au dimanche 29 novembre 2026 à 13 h 00"
+        "label": null,
+        "from": "2026-11-29T11:00:00",
+        "to": "2026-11-29T13:00:00",
+        "text": "dimanche 29 novembre 2026 à 6 h 00 au dimanche 29 novembre 2026 à 8 h 00"
       },
       "priceDisplay": "974 900$",
       "priceAmount": 974900,
@@ -525,8 +525,8 @@
       "powderRooms": null,
       "livingArea": null,
       "landArea": "369,30 m²",
-      "descriptionText": "Splendide duplex offrant deux très grands 5 ½, idéal pour un investisseur ou un propriétaire occupant. Une unité est actuellement vacante, tandis que la seconde est louée à 1 250 $/mois, pour un revenu locatif annuel potentiel de 34 000 $. Chaque logement comprend trois chambres à coucher, une salle de bain et des espaces de vie spacieux et fonctionnels. La seconde unité bénéficie également d'un espace de rangement et d'une salle de lavage. Vaste cour clôturée offrant intimité et tranquillité. Emplacement stratégique à proximité des écoles, des garderies, des parcs, de l'hôpital, des transports en commun et des principaux axes routiers.",
-      "descriptionHtml": "Splendide duplex offrant deux très grands 5 ½, idéal pour un investisseur ou un propriétaire occupant. Une unité est actuellement vacante, tandis que la seconde est louée à 1 250 $/mois, pour un revenu locatif annuel potentiel de 34 000 $. Chaque logement comprend trois chambres à coucher, une salle de bain et des espaces de vie spacieux et fonctionnels. La seconde unité bénéficie également d'un espace de rangement et d'une salle de lavage. Vaste cour clôturée offrant intimité et tranquillité. Emplacement stratégique à proximité des écoles, des garderies, des parcs, de l'hôpital, des transports en commun et des principaux axes routiers.",
+      "descriptionText": "Splendide duplex offrant deux très grands 5 ½, idéal pour un investisseur ou un propriétaire occupant. Une unité est actuellement vacante, tandis que la seconde est louée à 1 205 $/mois, pour un revenu locatif annuel potentiel de 34 000 $. Chaque logement comprend trois chambres à coucher, une salle de bain et des espaces de vie spacieux et fonctionnels. La seconde unité bénéficie également d'un espace de rangement et d'une salle de lavage. Vaste cour clôturée offrant intimité et tranquillité. Emplacement stratégique à proximité des écoles, des garderies, des parcs, de l'hôpital, des transports en commun et des principaux axes routiers.",
+      "descriptionHtml": "Splendide duplex offrant deux très grands 5 ½, idéal pour un investisseur ou un propriétaire occupant. Une unité est actuellement vacante, tandis que la seconde est louée à 1 205 $/mois, pour un revenu locatif annuel potentiel de 34 000 $. Chaque logement comprend trois chambres à coucher, une salle de bain et des espaces de vie spacieux et fonctionnels. La seconde unité bénéficie également d'un espace de rangement et d'une salle de lavage. Vaste cour clôturée offrant intimité et tranquillité. Emplacement stratégique à proximité des écoles, des garderies, des parcs, de l'hôpital, des transports en commun et des principaux axes routiers.",
       "photos": [
         {
           "alt": "Photo principale",
@@ -595,7 +595,7 @@
       "longitude": -73.897923578,
       "showMap": true,
       "datePosted": "2026-11-28T05:00:00.000000Z",
-      "updatedAt": "2026-11-28T20:22:58.050906Z"
+      "updatedAt": "2026-11-29T20:18:10.974008Z"
     },
     {
       "id": "21771906",
