@@ -2,19 +2,14 @@
   "source": "https://www.remax-quebec.com/fr/courtiers-immobiliers/philippe.cloutier",
   "brokerSlug": "philippe.cloutier",
   "brokerId": 25624,
-  "syncedAt": "2026-11-29T20:45:30.132Z",
+  "syncedAt": "2026-12-01T02:49:46.604Z",
   "listings": [
     {
       "id": "19593721",
       "centris": "19593721",
       "status": "a-vendre",
       "statusLabel": "À vendre",
-      "openHouse": {
-        "label": null,
-        "from": "2026-11-29T11:00:00",
-        "to": "2026-11-29T13:00:00",
-        "text": "dimanche 29 novembre 2026 à 6 h 00 au dimanche 29 novembre 2026 à 8 h 00"
-      },
+      "openHouse": null,
       "priceDisplay": "974 900$",
       "priceAmount": 974900,
       "priceKind": "sale",
@@ -105,7 +100,7 @@
       "longitude": -73.6167996,
       "showMap": true,
       "datePosted": "2026-11-24T05:00:00.000000Z",
-      "updatedAt": "2026-11-24T10:37:14.933187Z"
+      "updatedAt": "2026-11-30T13:22:00.925770Z"
     },
     {
       "id": "14442444",
@@ -595,7 +590,7 @@
       "longitude": -73.897923578,
       "showMap": true,
       "datePosted": "2026-11-28T05:00:00.000000Z",
-      "updatedAt": "2026-11-29T20:18:10.974008Z"
+      "updatedAt": "2026-11-30T16:33:47.776363Z"
     },
     {
       "id": "21771906",
