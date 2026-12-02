@@ -2,7 +2,7 @@
   "source": "https://www.remax-quebec.com/fr/courtiers-immobiliers/philippe.cloutier",
   "brokerSlug": "philippe.cloutier",
   "brokerId": 25624,
-  "syncedAt": "2026-12-01T02:49:46.604Z",
+  "syncedAt": "2026-12-02T11:03:18.770Z",
   "listings": [
     {
       "id": "19593721",
@@ -593,13 +593,13 @@
       "updatedAt": "2026-11-30T16:33:47.776363Z"
     },
     {
-      "id": "21771906",
-      "centris": "21771906",
+      "id": "9844822",
+      "centris": "9844822",
       "status": "a-vendre",
       "statusLabel": "À vendre",
       "openHouse": null,
-      "priceDisplay": "495 000$",
-      "priceAmount": 495000,
+      "priceDisplay": "494 000$",
+      "priceAmount": 494000,
       "priceKind": "sale",
       "address": "100 Rue des Manoirs app. 308",
       "city": "Deux-Montagnes",
@@ -623,72 +623,72 @@
       "photos": [
         {
           "alt": "Photo principale",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m21771906-pri01-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m21771906-pri01-01.jpg"
+          "large": "https://media.remax-quebec.com/img/www_large/0026/m9844822-pri01-01.jpg",
+          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m9844822-pri01-01.jpg"
         },
         {
           "alt": "Vue d'ensemble",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m21771906-vde02-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m21771906-vde02-01.jpg"
+          "large": "https://media.remax-quebec.com/img/www_large/0026/m9844822-vde02-01.jpg",
+          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m9844822-vde02-01.jpg"
         },
         {
           "alt": "Cuisine",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m21771906-cui03-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m21771906-cui03-01.jpg"
+          "large": "https://media.remax-quebec.com/img/www_large/0026/m9844822-cui03-01.jpg",
+          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m9844822-cui03-01.jpg"
         },
         {
           "alt": "Chambre à coucher",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m21771906-cac04-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m21771906-cac04-01.jpg"
+          "large": "https://media.remax-quebec.com/img/www_large/0026/m9844822-cac04-01.jpg",
+          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m9844822-cac04-01.jpg"
         },
         {
           "alt": "Chambre à coucher",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m21771906-cac05-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m21771906-cac05-01.jpg"
+          "large": "https://media.remax-quebec.com/img/www_large/0026/m9844822-cac05-01.jpg",
+          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m9844822-cac05-01.jpg"
         },
         {
           "alt": "Vue d'ensemble",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m21771906-vde06-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m21771906-vde06-01.jpg"
+          "large": "https://media.remax-quebec.com/img/www_large/0026/m9844822-vde06-01.jpg",
+          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m9844822-vde06-01.jpg"
         },
         {
           "alt": "Cuisine",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m21771906-cui07-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m21771906-cui07-01.jpg"
+          "large": "https://media.remax-quebec.com/img/www_large/0026/m9844822-cui07-01.jpg",
+          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m9844822-cui07-01.jpg"
         },
         {
           "alt": "Cuisine",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m21771906-cui08-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m21771906-cui08-01.jpg"
+          "large": "https://media.remax-quebec.com/img/www_large/0026/m9844822-cui08-01.jpg",
+          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m9844822-cui08-01.jpg"
         },
         {
           "alt": "Cuisine",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m21771906-cui09-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m21771906-cui09-01.jpg"
+          "large": "https://media.remax-quebec.com/img/www_large/0026/m9844822-cui09-01.jpg",
+          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m9844822-cui09-01.jpg"
         },
         {
           "alt": "Cuisine",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m21771906-cui10-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m21771906-cui10-01.jpg"
+          "large": "https://media.remax-quebec.com/img/www_large/0026/m9844822-cui10-01.jpg",
+          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m9844822-cui10-01.jpg"
         },
         {
           "alt": "Vue d'ensemble",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m21771906-vde11-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m21771906-vde11-01.jpg"
+          "large": "https://media.remax-quebec.com/img/www_large/0026/m9844822-vde11-01.jpg",
+          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m9844822-vde11-01.jpg"
         },
         {
           "alt": "Salle à manger",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m21771906-sam12-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m21771906-sam12-01.jpg"
+          "large": "https://media.remax-quebec.com/img/www_large/0026/m9844822-sam12-01.jpg",
+          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m9844822-sam12-01.jpg"
         }
       ],
       "photoCount": 35,
-      "listingUrl": "https://www.remax-quebec.com/fr/proprietes/condo-a-vendre-laval-rive-nord/100-rue-des-manoirs-deux-montagnes-nord-21771906",
+      "listingUrl": "https://www.remax-quebec.com/fr/proprietes/condo-a-vendre-laval-rive-nord/100-rue-des-manoirs-deux-montagnes-nord-9844822",
       "latitude": 45.5427546,
       "longitude": -73.9181946,
       "showMap": true,
-      "datePosted": "2026-10-17T04:00:00.000000Z",
-      "updatedAt": "2026-10-18T03:23:17.068524Z"
+      "datePosted": "2026-12-02T05:00:00.000000Z",
+      "updatedAt": "2026-12-02T10:34:18.617374Z"
     },
     {
       "id": "13402360",
