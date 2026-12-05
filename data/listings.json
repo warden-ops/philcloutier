@@ -2,7 +2,7 @@
   "source": "https://www.remax-quebec.com/fr/courtiers-immobiliers/philippe.cloutier",
   "brokerSlug": "philippe.cloutier",
   "brokerId": 25624,
-  "syncedAt": "2026-12-02T11:03:18.770Z",
+  "syncedAt": "2026-12-05T20:46:01.048Z",
   "listings": [
     {
       "id": "19593721",
@@ -584,13 +584,13 @@
           "medium": "https://media.remax-quebec.com/img/www_medium/0026/m18274157-sam12-01.jpg"
         }
       ],
-      "photoCount": 23,
+      "photoCount": 27,
       "listingUrl": "https://www.remax-quebec.com/fr/proprietes/duplex-a-vendre-laval-rive-nord/289-293-rue-st-eustache-saint-eustache-ouest-18274157",
       "latitude": 45.558529348,
       "longitude": -73.897923578,
       "showMap": true,
       "datePosted": "2026-11-28T05:00:00.000000Z",
-      "updatedAt": "2026-11-30T16:33:47.776363Z"
+      "updatedAt": "2026-12-05T10:26:36.789052Z"
     },
     {
       "id": "9844822",
