@@ -2,8 +2,214 @@
   "source": "https://www.remax-quebec.com/fr/courtiers-immobiliers/philippe.cloutier",
   "brokerSlug": "philippe.cloutier",
   "brokerId": 25624,
-  "syncedAt": "2026-12-08T02:25:16.965Z",
+  "syncedAt": "2026-12-08T23:41:11.676Z",
   "listings": [
+    {
+      "id": "13491341",
+      "centris": "13491341",
+      "status": "a-vendre",
+      "statusLabel": "À vendre",
+      "openHouse": {
+        "label": "Visite libre ce dimanche",
+        "from": "2026-12-13T12:00:00-05:00",
+        "to": "2026-12-13T14:00:00-05:00",
+        "text": "Visite libre ce dimanche · dimanche 13 décembre 2026 à 12 h 00 au dimanche 13 décembre 2026 à 14 h 00"
+      },
+      "priceDisplay": "624 900$",
+      "priceAmount": 624900,
+      "priceKind": "sale",
+      "address": "381Z Rue René-Lecavalier",
+      "city": "Terrebonne",
+      "cityFull": "Terrebonne (Terrebonne) (Côte Terrebonne)",
+      "region": "Lanaudière",
+      "postalCode": "J7Y0N5",
+      "streetNumber": "381Z",
+      "streetName": "Rue René-Lecavalier",
+      "unit": null,
+      "propertyKind": "Maison à étages",
+      "propertyType": "En rangée",
+      "bedrooms": "3 chambres",
+      "bedroomsCount": 3,
+      "bathrooms": "1 salle de bain",
+      "bathroomsCount": 1,
+      "powderRooms": "2 salles d'eau",
+      "livingArea": "98,80 m²",
+      "landArea": null,
+      "descriptionText": "Découvrez cette superbe copropriété de style maison de ville, construite en 2017, au coeur du projet MDV3 à Terrebonne! Offrant une aire de vie lumineuse, une cuisine moderne avec îlot central, deux chambres avec walk-in et une salle de bain complète. La mezzanine polyvalente donne accès à une magnifique terrasse privée sur le toit. Le sous-sol propose une salle familiale, une salle d'eau et du rangement. Garage privé intégré. Profitez également des installations du projet : piscine extérieure, chalet urbain, parcs, aires de jeux et sentiers piétonniers. Un cadre de vie exceptionnel alliant confort et modernité!",
+      "descriptionHtml": "Découvrez cette superbe copropriété de style maison de ville, construite en 2017, au coeur du projet MDV3 à Terrebonne! Offrant une aire de vie lumineuse, une cuisine moderne avec îlot central, deux chambres avec walk-in et une salle de bain complète. La mezzanine polyvalente donne accès à une magnifique terrasse privée sur le toit. Le sous-sol propose une salle familiale, une salle d'eau et du rangement. Garage privé intégré. Profitez également des installations du projet : piscine extérieure, chalet urbain, parcs, aires de jeux et sentiers piétonniers. Un cadre de vie exceptionnel alliant confort et modernité!",
+      "photos": [
+        {
+          "alt": "Photo principale",
+          "large": "https://media.remax-quebec.com/img/www_large/0026/m13491341-pri01-01.jpg",
+          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m13491341-pri01-01.jpg"
+        },
+        {
+          "alt": "Vue aérienne",
+          "large": "https://media.remax-quebec.com/img/www_large/0026/m13491341-aer02-01.jpg",
+          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m13491341-aer02-01.jpg"
+        },
+        {
+          "alt": "Cour arrière",
+          "large": "https://media.remax-quebec.com/img/www_large/0026/m13491341-cou03-01.jpg",
+          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m13491341-cou03-01.jpg"
+        },
+        {
+          "alt": "Salon",
+          "large": "https://media.remax-quebec.com/img/www_large/0026/m13491341-sal04-01.jpg",
+          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m13491341-sal04-01.jpg"
+        },
+        {
+          "alt": "Salon",
+          "large": "https://media.remax-quebec.com/img/www_large/0026/m13491341-sal05-01.jpg",
+          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m13491341-sal05-01.jpg"
+        },
+        {
+          "alt": "Salon",
+          "large": "https://media.remax-quebec.com/img/www_large/0026/m13491341-sal06-01.jpg",
+          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m13491341-sal06-01.jpg"
+        },
+        {
+          "alt": "Salon",
+          "large": "https://media.remax-quebec.com/img/www_large/0026/m13491341-sal07-01.jpg",
+          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m13491341-sal07-01.jpg"
+        },
+        {
+          "alt": "Vue d'ensemble",
+          "large": "https://media.remax-quebec.com/img/www_large/0026/m13491341-vde08-01.jpg",
+          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m13491341-vde08-01.jpg"
+        },
+        {
+          "alt": "Vue d'ensemble",
+          "large": "https://media.remax-quebec.com/img/www_large/0026/m13491341-vde09-01.jpg",
+          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m13491341-vde09-01.jpg"
+        },
+        {
+          "alt": "Salle à manger",
+          "large": "https://media.remax-quebec.com/img/www_large/0026/m13491341-sam10-01.jpg",
+          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m13491341-sam10-01.jpg"
+        },
+        {
+          "alt": "Salle à manger",
+          "large": "https://media.remax-quebec.com/img/www_large/0026/m13491341-sam11-01.jpg",
+          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m13491341-sam11-01.jpg"
+        },
+        {
+          "alt": "Salle à manger",
+          "large": "https://media.remax-quebec.com/img/www_large/0026/m13491341-sam12-01.jpg",
+          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m13491341-sam12-01.jpg"
+        }
+      ],
+      "photoCount": 62,
+      "listingUrl": "https://www.remax-quebec.com/fr/proprietes/maison-a-vendre-lanaudiere/381z-rue-rene-lecavalier-terrebonne-terrebonne-cote-terrebonne-13491341",
+      "latitude": 45.6820936,
+      "longitude": -73.7357686,
+      "showMap": true,
+      "datePosted": "2026-12-08T05:00:00.000000Z",
+      "updatedAt": "2026-12-08T10:43:34.687477Z"
+    },
+    {
+      "id": "22155951",
+      "centris": "22155951",
+      "status": "a-vendre",
+      "statusLabel": "À vendre",
+      "openHouse": {
+        "label": "Visite libre ce dimanche",
+        "from": "2026-12-13T12:00:00-05:00",
+        "to": "2026-12-13T14:00:00-05:00",
+        "text": "Visite libre ce dimanche · dimanche 13 décembre 2026 à 12 h 00 au dimanche 13 décembre 2026 à 14 h 00"
+      },
+      "priceDisplay": "624 900$",
+      "priceAmount": 624900,
+      "priceKind": "sale",
+      "address": "381 Rue René-Lecavalier",
+      "city": "Terrebonne",
+      "cityFull": "Terrebonne (Terrebonne) (Côte Terrebonne)",
+      "region": "Lanaudière",
+      "postalCode": "J6Y0N5",
+      "streetNumber": "381",
+      "streetName": "Rue René-Lecavalier",
+      "unit": null,
+      "propertyKind": "Maison à étages",
+      "propertyType": "En rangée",
+      "bedrooms": "3 chambres",
+      "bedroomsCount": 3,
+      "bathrooms": "1 salle de bain",
+      "bathroomsCount": 1,
+      "powderRooms": "2 salles d'eau",
+      "livingArea": "98,80 m²",
+      "landArea": null,
+      "descriptionText": "Découvrez cette superbe copropriété de style maison de ville, construite en 2017, au coeur du projet MDV3 à Terrebonne! Offrant une aire de vie lumineuse, une cuisine moderne avec îlot central, deux chambres avec walk-in et une salle de bain complète. La mezzanine polyvalente donne accès à une magnifique terrasse privée sur le toit. Le sous-sol propose une salle familiale, une salle d'eau et du rangement. Garage privé intégré. Profitez également des installations du projet : piscine extérieure, chalet urbain, parcs, aires de jeux et sentiers piétonniers. Un cadre de vie exceptionnel alliant confort et modernité!",
+      "descriptionHtml": "Découvrez cette superbe copropriété de style maison de ville, construite en 2017, au coeur du projet MDV3 à Terrebonne! Offrant une aire de vie lumineuse, une cuisine moderne avec îlot central, deux chambres avec walk-in et une salle de bain complète. La mezzanine polyvalente donne accès à une magnifique terrasse privée sur le toit. Le sous-sol propose une salle familiale, une salle d'eau et du rangement. Garage privé intégré. Profitez également des installations du projet : piscine extérieure, chalet urbain, parcs, aires de jeux et sentiers piétonniers. Un cadre de vie exceptionnel alliant confort et modernité!",
+      "photos": [
+        {
+          "alt": "Photo principale",
+          "large": "https://media.remax-quebec.com/img/www_large/0026/m22155951-pri01-01.jpg",
+          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m22155951-pri01-01.jpg"
+        },
+        {
+          "alt": "Terrasse",
+          "large": "https://media.remax-quebec.com/img/www_large/0026/m22155951-tse02-01.jpg",
+          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m22155951-tse02-01.jpg"
+        },
+        {
+          "alt": "Vue d'ensemble",
+          "large": "https://media.remax-quebec.com/img/www_large/0026/m22155951-vde03-01.jpg",
+          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m22155951-vde03-01.jpg"
+        },
+        {
+          "alt": "Salon",
+          "large": "https://media.remax-quebec.com/img/www_large/0026/m22155951-sal04-01.jpg",
+          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m22155951-sal04-01.jpg"
+        },
+        {
+          "alt": "Salon",
+          "large": "https://media.remax-quebec.com/img/www_large/0026/m22155951-sal05-01.jpg",
+          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m22155951-sal05-01.jpg"
+        },
+        {
+          "alt": "Salon",
+          "large": "https://media.remax-quebec.com/img/www_large/0026/m22155951-sal06-01.jpg",
+          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m22155951-sal06-01.jpg"
+        },
+        {
+          "alt": "Vue d'ensemble",
+          "large": "https://media.remax-quebec.com/img/www_large/0026/m22155951-vde07-01.jpg",
+          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m22155951-vde07-01.jpg"
+        },
+        {
+          "alt": "Salle à manger",
+          "large": "https://media.remax-quebec.com/img/www_large/0026/m22155951-sam08-01.jpg",
+          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m22155951-sam08-01.jpg"
+        },
+        {
+          "alt": "Salle à manger",
+          "large": "https://media.remax-quebec.com/img/www_large/0026/m22155951-sam09-01.jpg",
+          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m22155951-sam09-01.jpg"
+        },
+        {
+          "alt": "Salle à manger",
+          "large": "https://media.remax-quebec.com/img/www_large/0026/m22155951-sam10-01.jpg",
+          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m22155951-sam10-01.jpg"
+        },
+        {
+          "alt": "Salle à manger",
+          "large": "https://media.remax-quebec.com/img/www_large/0026/m22155951-sam11-01.jpg",
+          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m22155951-sam11-01.jpg"
+        },
+        {
+          "alt": "Cuisine",
+          "large": "https://media.remax-quebec.com/img/www_large/0026/m22155951-cui12-01.jpg",
+          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m22155951-cui12-01.jpg"
+        }
+      ],
+      "photoCount": 57,
+      "listingUrl": "https://www.remax-quebec.com/fr/proprietes/maison-a-vendre-lanaudiere/381-rue-rene-lecavalier-terrebonne-terrebonne-cote-terrebonne-22155951",
+      "latitude": 45.6820936,
+      "longitude": -73.7357686,
+      "showMap": true,
+      "datePosted": "2026-12-08T05:00:00.000000Z",
+      "updatedAt": "2026-12-08T10:42:15.702856Z"
+    },
     {
       "id": "19593721",
       "centris": "19593721",
@@ -299,202 +505,6 @@
       "updatedAt": "2026-11-07T04:12:04.023514Z"
     },
     {
-      "id": "21665836",
-      "centris": "21665836",
-      "status": "a-vendre",
-      "statusLabel": "À vendre",
-      "openHouse": null,
-      "priceDisplay": "649 900$",
-      "priceAmount": 649900,
-      "priceKind": "sale",
-      "address": "381Z Rue René-Lecavalier",
-      "city": "Terrebonne",
-      "cityFull": "Terrebonne (Terrebonne) (Côte Terrebonne)",
-      "region": "Lanaudière",
-      "postalCode": "J7Y0N5",
-      "streetNumber": "381Z",
-      "streetName": "Rue René-Lecavalier",
-      "unit": null,
-      "propertyKind": "Maison à étages",
-      "propertyType": "En rangée",
-      "bedrooms": "3 chambres",
-      "bedroomsCount": 3,
-      "bathrooms": "1 salle de bain",
-      "bathroomsCount": 1,
-      "powderRooms": "2 salles d'eau",
-      "livingArea": "98,80 m²",
-      "landArea": null,
-      "descriptionText": "Découvrez cette superbe copropriété de style maison de ville, construite en 2017, au coeur du projet MDV3 à Terrebonne! Offrant une aire de vie lumineuse, une cuisine moderne avec îlot central, deux chambres avec walk-in et une salle de bain complète. La mezzanine polyvalente donne accès à une magnifique terrasse privée sur le toit. Le sous-sol propose une salle familiale, une salle d'eau et du rangement. Garage privé intégré. Profitez également des installations du projet : piscine extérieure, chalet urbain, parcs, aires de jeux et sentiers piétonniers. Un cadre de vie exceptionnel alliant confort et modernité!",
-      "descriptionHtml": "Découvrez cette superbe copropriété de style maison de ville, construite en 2017, au coeur du projet MDV3 à Terrebonne! Offrant une aire de vie lumineuse, une cuisine moderne avec îlot central, deux chambres avec walk-in et une salle de bain complète. La mezzanine polyvalente donne accès à une magnifique terrasse privée sur le toit. Le sous-sol propose une salle familiale, une salle d'eau et du rangement. Garage privé intégré. Profitez également des installations du projet : piscine extérieure, chalet urbain, parcs, aires de jeux et sentiers piétonniers. Un cadre de vie exceptionnel alliant confort et modernité!",
-      "photos": [
-        {
-          "alt": "Photo principale",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m21665836-pri01-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m21665836-pri01-01.jpg"
-        },
-        {
-          "alt": "Vue aérienne",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m21665836-aer02-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m21665836-aer02-01.jpg"
-        },
-        {
-          "alt": "Cour arrière",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m21665836-cou03-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m21665836-cou03-01.jpg"
-        },
-        {
-          "alt": "Salon",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m21665836-sal04-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m21665836-sal04-01.jpg"
-        },
-        {
-          "alt": "Salon",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m21665836-sal05-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m21665836-sal05-01.jpg"
-        },
-        {
-          "alt": "Salon",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m21665836-sal06-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m21665836-sal06-01.jpg"
-        },
-        {
-          "alt": "Salon",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m21665836-sal07-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m21665836-sal07-01.jpg"
-        },
-        {
-          "alt": "Vue d'ensemble",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m21665836-vde08-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m21665836-vde08-01.jpg"
-        },
-        {
-          "alt": "Vue d'ensemble",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m21665836-vde09-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m21665836-vde09-01.jpg"
-        },
-        {
-          "alt": "Salle à manger",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m21665836-sam10-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m21665836-sam10-01.jpg"
-        },
-        {
-          "alt": "Salle à manger",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m21665836-sam11-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m21665836-sam11-01.jpg"
-        },
-        {
-          "alt": "Salle à manger",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m21665836-sam12-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m21665836-sam12-01.jpg"
-        }
-      ],
-      "photoCount": 62,
-      "listingUrl": "https://www.remax-quebec.com/fr/proprietes/maison-a-vendre-lanaudiere/381z-rue-rene-lecavalier-terrebonne-terrebonne-cote-terrebonne-21665836",
-      "latitude": 45.6820936,
-      "longitude": -73.7357686,
-      "showMap": true,
-      "datePosted": "2026-10-23T04:00:00.000000Z",
-      "updatedAt": "2026-11-13T00:39:08.543200Z"
-    },
-    {
-      "id": "13596025",
-      "centris": "13596025",
-      "status": "a-vendre",
-      "statusLabel": "À vendre",
-      "openHouse": null,
-      "priceDisplay": "649 900$",
-      "priceAmount": 649900,
-      "priceKind": "sale",
-      "address": "381 Rue René-Lecavalier",
-      "city": "Terrebonne",
-      "cityFull": "Terrebonne (Terrebonne) (Côte Terrebonne)",
-      "region": "Lanaudière",
-      "postalCode": "J6Y0N5",
-      "streetNumber": "381",
-      "streetName": "Rue René-Lecavalier",
-      "unit": null,
-      "propertyKind": "Maison à étages",
-      "propertyType": "En rangée",
-      "bedrooms": "3 chambres",
-      "bedroomsCount": 3,
-      "bathrooms": "1 salle de bain",
-      "bathroomsCount": 1,
-      "powderRooms": "2 salles d'eau",
-      "livingArea": "98,80 m²",
-      "landArea": null,
-      "descriptionText": "Découvrez cette superbe copropriété de style maison de ville, construite en 2017, au coeur du projet MDV3 à Terrebonne! Offrant une aire de vie lumineuse, une cuisine moderne avec îlot central, deux chambres avec walk-in et une salle de bain complète. La mezzanine polyvalente donne accès à une magnifique terrasse privée sur le toit. Le sous-sol propose une salle familiale, une salle d'eau et du rangement. Garage privé intégré. Profitez également des installations du projet : piscine extérieure, chalet urbain, parcs, aires de jeux et sentiers piétonniers. Un cadre de vie exceptionnel alliant confort et modernité!",
-      "descriptionHtml": "Découvrez cette superbe copropriété de style maison de ville, construite en 2017, au coeur du projet MDV3 à Terrebonne! Offrant une aire de vie lumineuse, une cuisine moderne avec îlot central, deux chambres avec walk-in et une salle de bain complète. La mezzanine polyvalente donne accès à une magnifique terrasse privée sur le toit. Le sous-sol propose une salle familiale, une salle d'eau et du rangement. Garage privé intégré. Profitez également des installations du projet : piscine extérieure, chalet urbain, parcs, aires de jeux et sentiers piétonniers. Un cadre de vie exceptionnel alliant confort et modernité!",
-      "photos": [
-        {
-          "alt": "Photo principale",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m13596025-pri01-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m13596025-pri01-01.jpg"
-        },
-        {
-          "alt": "Terrasse",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m13596025-tse02-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m13596025-tse02-01.jpg"
-        },
-        {
-          "alt": "Vue d'ensemble",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m13596025-vde03-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m13596025-vde03-01.jpg"
-        },
-        {
-          "alt": "Salon",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m13596025-sal04-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m13596025-sal04-01.jpg"
-        },
-        {
-          "alt": "Salon",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m13596025-sal05-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m13596025-sal05-01.jpg"
-        },
-        {
-          "alt": "Salon",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m13596025-sal06-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m13596025-sal06-01.jpg"
-        },
-        {
-          "alt": "Vue d'ensemble",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m13596025-vde07-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m13596025-vde07-01.jpg"
-        },
-        {
-          "alt": "Salle à manger",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m13596025-sam08-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m13596025-sam08-01.jpg"
-        },
-        {
-          "alt": "Salle à manger",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m13596025-sam09-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m13596025-sam09-01.jpg"
-        },
-        {
-          "alt": "Salle à manger",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m13596025-sam10-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m13596025-sam10-01.jpg"
-        },
-        {
-          "alt": "Salle à manger",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m13596025-sam11-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m13596025-sam11-01.jpg"
-        },
-        {
-          "alt": "Cuisine",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m13596025-cui12-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m13596025-cui12-01.jpg"
-        }
-      ],
-      "photoCount": 57,
-      "listingUrl": "https://www.remax-quebec.com/fr/proprietes/maison-a-vendre-lanaudiere/381-rue-rene-lecavalier-terrebonne-terrebonne-cote-terrebonne-13596025",
-      "latitude": 45.6820936,
-      "longitude": -73.7357686,
-      "showMap": true,
-      "datePosted": "2026-10-19T04:00:00.000000Z",
-      "updatedAt": "2026-11-13T00:38:33.354399Z"
-    },
-    {
       "id": "18274157",
       "centris": "18274157",
       "status": "a-vendre",
@@ -786,7 +796,7 @@
       "longitude": -73.8556026,
       "showMap": true,
       "datePosted": "2026-10-01T04:00:00.000000Z",
-      "updatedAt": "2026-11-23T13:09:33.015795Z"
+      "updatedAt": "2026-12-08T10:27:34.022359Z"
     },
     {
       "id": "18249507",
