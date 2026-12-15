@@ -2,7 +2,7 @@
   "source": "https://www.remax-quebec.com/fr/courtiers-immobiliers/philippe.cloutier",
   "brokerSlug": "philippe.cloutier",
   "brokerId": 25624,
-  "syncedAt": "2026-12-14T10:08:55.877Z",
+  "syncedAt": "2026-12-15T10:13:03.922Z",
   "listings": [
     {
       "id": "19593721",
@@ -394,7 +394,7 @@
       "longitude": -73.7357686,
       "showMap": true,
       "datePosted": "2026-12-08T05:00:00.000000Z",
-      "updatedAt": "2026-12-13T00:53:54.987212Z"
+      "updatedAt": "2026-12-14T13:01:48.821520Z"
     },
     {
       "id": "22155951",
@@ -492,7 +492,7 @@
       "longitude": -73.7357686,
       "showMap": true,
       "datePosted": "2026-12-08T05:00:00.000000Z",
-      "updatedAt": "2026-12-13T00:54:01.656438Z"
+      "updatedAt": "2026-12-14T13:01:48.821520Z"
     },
     {
       "id": "18274157",
@@ -590,7 +590,7 @@
       "longitude": -73.897923578,
       "showMap": true,
       "datePosted": "2026-11-28T05:00:00.000000Z",
-      "updatedAt": "2026-12-08T00:34:10.282667Z"
+      "updatedAt": "2026-12-15T00:53:54.132327Z"
     },
     {
       "id": "9844822",
@@ -787,104 +787,6 @@
       "showMap": true,
       "datePosted": "2026-10-01T04:00:00.000000Z",
       "updatedAt": "2026-12-08T10:27:34.022359Z"
-    },
-    {
-      "id": "18249507",
-      "centris": "18249507",
-      "status": "a-vendre",
-      "statusLabel": "À vendre",
-      "openHouse": null,
-      "priceDisplay": "399 900$",
-      "priceAmount": 399900,
-      "priceKind": "sale",
-      "address": "1316 Île du Canard-Blanc",
-      "city": "Lac-Simon",
-      "cityFull": "Lac-Simon",
-      "region": "Outaouais",
-      "postalCode": "J0V1E0",
-      "streetNumber": "1316",
-      "streetName": "Île du Canard-Blanc",
-      "unit": null,
-      "propertyKind": "Maison de plain-pied",
-      "propertyType": "Détaché / Isolé",
-      "bedrooms": "3 chambres",
-      "bedroomsCount": 3,
-      "bathrooms": "1 salle de bain",
-      "bathroomsCount": 1,
-      "powderRooms": null,
-      "livingArea": null,
-      "landArea": "2 516 m²",
-      "descriptionText": "Superbe chalet situé sur une île du splendide Lac Simon, offrant un cadre de vie unique au coeur de la nature. Son aire ouverte lumineuse, son plafond cathédrale, ses boiseries chaleureuses et son poêle à bois créent une ambiance des plus accueillantes. La propriété comprend deux chambres au rez-de-chaussée, une salle de bain ainsi qu'une vaste mezzanine polyvalente. À l'extérieur, profitez d'une terrasse intime entourée d'arbres matures et d'un accès privilégié au lac. Plusieurs améliorations ont été réalisées, dont des travaux de pieutage en 2021. Un véritable havre de paix pour les amateurs de nature et de plein air.",
-      "descriptionHtml": "Superbe chalet situé sur une île du splendide Lac Simon, offrant un cadre de vie unique au coeur de la nature. Son aire ouverte lumineuse, son plafond cathédrale, ses boiseries chaleureuses et son poêle à bois créent une ambiance des plus accueillantes. La propriété comprend deux chambres au rez-de-chaussée, une salle de bain ainsi qu'une vaste mezzanine polyvalente. À l'extérieur, profitez d'une terrasse intime entourée d'arbres matures et d'un accès privilégié au lac. Plusieurs améliorations ont été réalisées, dont des travaux de pieutage en 2021. Un véritable havre de paix pour les amateurs de nature et de plein air.",
-      "photos": [
-        {
-          "alt": "Photo principale",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m18249507-pri01-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m18249507-pri01-01.jpg"
-        },
-        {
-          "alt": "Vue sur l'eau",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m18249507-vea02-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m18249507-vea02-01.jpg"
-        },
-        {
-          "alt": "Vue aérienne",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m18249507-aer03-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m18249507-aer03-01.jpg"
-        },
-        {
-          "alt": "Vue aérienne",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m18249507-aer04-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m18249507-aer04-01.jpg"
-        },
-        {
-          "alt": "Vue d'ensemble",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m18249507-vde05-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m18249507-vde05-01.jpg"
-        },
-        {
-          "alt": "Vue d'ensemble",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m18249507-vde06-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m18249507-vde06-01.jpg"
-        },
-        {
-          "alt": "Salon",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m18249507-sal07-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m18249507-sal07-01.jpg"
-        },
-        {
-          "alt": "Salon",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m18249507-sal08-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m18249507-sal08-01.jpg"
-        },
-        {
-          "alt": "Salon",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m18249507-sal09-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m18249507-sal09-01.jpg"
-        },
-        {
-          "alt": "Salon",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m18249507-sal10-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m18249507-sal10-01.jpg"
-        },
-        {
-          "alt": "Salon",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m18249507-sal11-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m18249507-sal11-01.jpg"
-        },
-        {
-          "alt": "Salon",
-          "large": "https://media.remax-quebec.com/img/www_large/0026/m18249507-sal12-01.jpg",
-          "medium": "https://media.remax-quebec.com/img/www_medium/0026/m18249507-sal12-01.jpg"
-        }
-      ],
-      "photoCount": 51,
-      "listingUrl": "https://www.remax-quebec.com/fr/proprietes/maison-a-vendre-outaouais/1316-ile-du-canard-blanc-lac-simon-18249507",
-      "latitude": 45.9475736,
-      "longitude": -75.0934656,
-      "showMap": true,
-      "datePosted": "2026-05-28T04:00:00.000000Z",
-      "updatedAt": "2026-11-11T16:19:51.484498Z"
     },
     {
       "id": "22144424",
